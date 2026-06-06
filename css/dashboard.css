@@ -1,0 +1,250 @@
+/* dashboard.css - Tampilan modern untuk dashboard admin WebGIS Binjai */
+
+/* ----- RESET & GLOBAL ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(145deg, #eef2f9 0%, #e2e8f0 100%);
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* Import font Inter dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+/* ----- NAVBAR ----- */
+.navbar {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(12px);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  background: linear-gradient(135deg, #ffffff, #a5c9ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.navbar a {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 1rem;
+  border-radius: 40px;
+  transition: all 0.2s;
+}
+
+.navbar a:hover {
+  background: #3b82f6;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* ----- CONTAINER UTAMA ----- */
+.container {
+  max-width: 1400px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+/* ----- KARTU (CARD) ----- */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  border-radius: 28px;
+  box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+  padding: 1.8rem 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 25px 40px -14px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #0f172a;
+  border-left: 5px solid #3b82f6;
+  padding-left: 1rem;
+}
+
+/* Tombol */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(95deg, #0f172a, #1e293b);
+  color: white;
+  padding: 0.7rem 1.4rem;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+  margin-top: 1.2rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.btn:hover {
+  background: linear-gradient(95deg, #1e293b, #0f172a);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 18px -8px rgba(0, 0, 0, 0.2);
+}
+
+/* ----- TABEL DATA ----- */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 20px;
+  margin-top: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+table th {
+  background: #0f172a;
+  color: white;
+  padding: 1rem 1rem;
+  font-weight: 600;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid #e9edf2;
+  vertical-align: middle;
+}
+
+table tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* Aksi (tombol edit & hapus) */
+.aksi a {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.3rem 0.9rem;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
+  transition: 0.2s;
+}
+
+.aksi a:first-child {
+  background: #eef2ff;
+  color: #2563eb;
+  border: 1px solid #c7d2fe;
+}
+
+.aksi a:first-child:hover {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.aksi a:last-child {
+  background: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.aksi a:last-child:hover {
+  background: #dc2626;
+  color: white;
+  border-color: #dc2626;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+  .navbar div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container {
+    padding: 0 1rem;
+    margin: 1rem auto;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+  table th, table td {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+  }
+  .aksi a {
+    padding: 0.2rem 0.6rem;
+    margin-bottom: 0.2rem;
+    display: inline-block;
+  }
+  .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+  .card h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Efek tambahan untuk pesan kosong (jika data kosong) */
+.empty-row td {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+  font-style: italic;
+}
+
+/* Scroll halus */
+html {
+  scroll-behavior: smooth;
+}
